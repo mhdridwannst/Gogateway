@@ -144,3 +144,5 @@ Executed via `go test -bench=. -benchmem ./internal/...` on `AMD Ryzen 3 7320U w
 1. **No TLS/ACME Termination**: Designed to run behind an edge TLS terminator (e.g., AWS ALB, Cloudflare, or Kubernetes Ingress Controller) or terminate TLS via a future listener upgrade.
 2. **Static Configuration**: Routes are loaded at startup and validated strictly (`fail-fast`). Hot reloading via `SIGHUP` or `fsnotify` is intentionally omitted from the MVP.
 3. **In-Memory Rate Limiting**: Token buckets are stored in local process memory. In a multi-replica deployment (`replicas > 1`), rate limits apply per gateway pod rather than globally across a Redis cluster.
+
+## Long Journey is begin
